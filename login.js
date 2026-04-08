@@ -1,0 +1,9 @@
+function show(Class){
+    document.querySelector(".content").classList.add("hidden");
+    document.querySelector(".content1").classList.add("hidden");
+    document.querySelector(".content2").classList.add("hidden");
+    document.querySelector(".content3").classList.add("hidden");
+    document.querySelector("." + Class).classList.remove("hidden");
+}
+
+
